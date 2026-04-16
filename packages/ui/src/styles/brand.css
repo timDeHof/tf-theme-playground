@@ -1,0 +1,175 @@
+/* ===========================================
+   Brand Theme Variables
+   =========================================== */
+
+:root {
+  /* =========================
+   * Brand / Primary
+   * ========================= */
+  --primary-50: oklch(0.99 0.02 156.84 / 1);
+  --primary-100: oklch(0.97 0.04 157.57 / 1);
+  --primary-150: oklch(0.95 0.08 155.65 / 1);
+  --primary-200: oklch(0.85 0.11 160.24 / 1);
+  --primary-300: oklch(0.8 0.15 161.99 / 1);
+  --primary-400: oklch(0.73 0.21 147.82 / 1);
+  --primary-500: oklch(0.7 0.16 160.44 / 1);
+  --primary-600: oklch(0.64 0.14 159.96 / 1);
+  --primary-700: oklch(0.56 0.13 160.15 / 1);
+  --primary-800: oklch(0.47 0.11 158.53 / 1);
+  --primary-900: oklch(0.39 0.11 147.56 / 1);
+  --primary-950: oklch(0.32 0.08 155.52 / 1);
+
+  /* =========================
+   * Secondary / Lime
+   * ========================= */
+  --lime-100: oklch(0.98 0.06 117.31 / 1);
+  --lime-200: oklch(0.97 0.11 116.61 / 1);
+  --lime-300: oklch(0.95 0.18 120.56 / 1);
+  --lime-400: oklch(0.93 0.22 123.16 / 1); /* focus */
+  --lime-500: oklch(0.82 0.2 124.12 / 1);
+  --lime-600: oklch(0.64 0.16 123.14 / 1);
+  --lime-800: oklch(0.45 0.11 123.71 / 1);
+  --lime-900: oklch(0.39 0.1 124.73 / 1);
+
+  /* =========================
+   * Neutral / Gray
+   * ========================= */
+  --grey-100: oklch(0.96 0.01 286.27 / 1);
+  --grey-200: oklch(0.92 0.01 286.27 / 1);
+  --grey-300: oklch(0.85 0.01 239.83 / 1);
+  --grey-400: oklch(0.75 0.01 286.26 / 1);
+  --grey-500: oklch(0.65 0.01 286.19 / 1);
+  --grey-600: oklch(0.5 0 286.23 / 1);
+  --grey-700: oklch(0.4 0 286.25 / 1);
+  --grey-800: oklch(0.29 0 286.18 / 1);
+  --grey-900: oklch(0.23 0 286.09 / 1);
+
+  --white: oklch(1 0 0 / 1);
+  --black: oklch(0.18 0 285.98 / 1);
+
+  /* =========================
+   * Semantic
+   * ========================= */
+  --success: oklch(0.7 0.16 160.44 / 1);
+  --success-text: oklch(0.47 0.11 158.53 / 1);
+  --success-surface: oklch(0.97 0.04 157.57 / 1);
+
+  --warning: oklch(0.75 0.18 58.28 / 1);
+  --warning-text: oklch(0.44 0.1 63.15 / 1);
+  --warning-surface: oklch(0.97 0.02 78.22 / 1);
+
+  --error: oklch(0.67 0.22 25.12 / 1);
+  --error-text: oklch(0.54 0.17 29.7 / 1);
+  --error-surface: oklch(0.97 0.02 17.44 / 1);
+
+  --info: oklch(0.57 0.13 244.16 / 1);
+  --info-text: oklch(0.41 0.09 243.95 / 1);
+  --info-surface: oklch(0.97 0.02 248.01 / 1);
+
+  /* =========================
+   * UI Tokens
+   * ========================= */
+  --focus-ring: var(--lime-400);
+  --bg: var(--white);
+  --fg: var(--black);
+
+  --surface-primary: var(--white);
+  --surface-secondary: var(--grey-100);
+  --border: var(--grey-200);
+  --border-strong: var(--grey-300);
+
+  --text-primary: var(--grey-900);
+  --text-secondary: var(--grey-700);
+  --text-muted: var(--grey-600);
+  --text-disabled: var(--grey-500);
+
+  --map-pin-active: oklch(0.85 0.15 89.56 / 1);
+  --scrim: oklch(0 0 0 / 0.1);
+}
+
+/* Dark Mode */
+.dark {
+  /* =========================
+   * Brand / Primary
+   * ========================= */
+  --primary-50: oklch(0.7 0.16 160.44 / 1) / 5%;
+  --primary-100: oklch(0.7 0.16 160.44 / 1) / 10%;
+  --primary-150: oklch(0.7 0.16 160.44 / 1) / 13%;
+  --primary-200: oklch(0.7 0.16 160.44 / 1) / 20%;
+  --primary-300: oklch(0.85 0.17 162.37 / 1);
+  --primary-400: oklch(0.82 0.21 151.94 / 1);
+  --primary-500: oklch(0.7 0.16 160.44 / 1);
+  --primary-600: oklch(0.47 0.08 162.65 / 1);
+  --primary-700: oklch(0.38 0.06 162.45 / 1);
+  --primary-800: oklch(0.29 0.04 163.94 / 1);
+  --primary-900: oklch(0.23 0.03 161.45 / 1);
+  --primary-950: oklch(0.2 0.03 155.15 / 1);
+
+  /* =========================
+   * Secondary / Lime
+   * ========================= */
+  --lime-100: oklch(0.93 0.22 123.16 / 1) / 8%;
+  --lime-200: oklch(0.93 0.22 123.16 / 1) / 13%;
+  --lime-300: oklch(0.95 0.18 120.56 / 1) / 25%;
+  --lime-400: oklch(0.93 0.22 123.16 / 1); /* focus */
+  --lime-500: oklch(0.74 0.18 124.76 / 1);
+  --lime-600: oklch(0.4 0.1 125.67 / 1);
+  --lime-800: oklch(0.29 0.07 124.81 / 1);
+  --lime-900: oklch(0.24 0.06 121.67 / 1);
+
+  /* =========================
+   * Neutral / Grey
+   * ========================= */
+  --grey-100: oklch(0.23 0 286.09 / 1);
+  --grey-200: oklch(0.29 0 286.18 / 1);
+  --grey-300: oklch(0.35 0 286.22 / 1);
+  --grey-400: oklch(0.4 0 286.25 / 1);
+  --grey-500: oklch(0.5 0 286.23 / 1);
+  --grey-600: oklch(0.65 0.01 286.19 / 1);
+  --grey-700: oklch(0.75 0.01 286.26 / 1);
+  --grey-800: oklch(0.92 0.01 286.27 / 1);
+  --grey-900: oklch(0.96 0.01 286.27 / 1);
+
+  --white: oklch(1 0 0 / 1);
+  --black: oklch(0.18 0 285.98 / 1);
+
+  /* =========================
+   * Semantic
+   * ========================= */
+  --success: oklch(0.7 0.16 160.44 / 1);
+  --success-text: oklch(0.85 0.17 162.37 / 1);
+  --success-surface: oklch(0.7 0.16 160.44 / 10);
+
+  --warning: oklch(0.75 0.18 58.28 / 1);
+  --warning-text: oklch(0.82 0.15 72.1 / 1);
+  --warning-surface: oklch(0.75 0.18 58.28 / 10);
+
+  --error: oklch(0.67 0.22 25.12 / 1);
+  --error-text: oklch(0.73 0.17 22.18 / 1);
+  --error-surface: oklch(0.67 0.22 25.12 / 10);
+
+  --info: oklch(0.57 0.13 244.16 / 1);
+  --info-text: oklch(0.74 0.12 241.88 / 1);
+  --info-surface: oklch(0.57 0.13 244.16 / 10);
+
+  /* =========================
+   * UI Tokens
+   * ========================= */
+  --focus-ring: var(--lime-400);
+  --bg: var(--black);
+  --fg: var(--white);
+
+  --surface-primary: var(--grey-100);
+  --surface-secondary: var(--grey-200);
+
+  --border: var(--grey-300);
+  --border-strong: var(--grey-400);
+
+  --text-primary: var(--grey-900);
+  --text-secondary: var(--grey-700);
+  --text-muted: var(--grey-600);
+  --text-disabled: var(--grey-500);
+
+  --map-pin-active: oklch(0.85 0.15 89.56 / 1);
+  --scrim: oklch(0 0 0 / 0.1);
+}
